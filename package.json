@@ -1,0 +1,34 @@
+{
+  "name": "smm-semey-ai",
+  "version": "1.0.0",
+  "description": "Сайт-портфолио SMM Semey AI",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "check:content": "node scripts/check-content.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource-variable/geologica": "^6.0.1",
+    "@fontsource-variable/golos-text": "^6.0.0",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

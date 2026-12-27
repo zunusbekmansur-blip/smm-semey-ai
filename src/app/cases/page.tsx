@@ -5,6 +5,7 @@ import { Reveal } from "@/components/motion";
 import { PageHead } from "@/components/page-head";
 import { DemoBadge } from "@/components/project-card";
 import { cases } from "@/data/cases";
+import { asset } from "@/lib/asset";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata(
@@ -34,7 +35,7 @@ export default function CasesPage() {
             {c.media.map((m, i) => (
               <div key={m.alt + i} className={`relative aspect-video overflow-hidden rounded-lg border border-line bg-panel ${i === 0 ? "md:row-span-2 md:aspect-auto md:min-h-[26rem]" : i < 3 ? "md:aspect-auto" : ""}`}>
                 {m.video ? (
-                  <video src={m.video} poster={m.src || undefined} controls playsInline preload="none" aria-label={m.alt} className="absolute inset-0 h-full w-full object-cover" />
+                  <video src={asset(m.video)} poster={m.src ? asset(m.src) : undefined} controls playsInline preload="none" aria-label={m.alt} className="absolute inset-0 h-full w-full object-cover" />
                 ) : m.src ? (
                   <Image src={m.src} alt={m.alt} fill sizes={i === 0 ? "(min-width: 768px) 62vw, 92vw" : "(min-width: 768px) 30vw, 92vw"} className="object-cover" />
                 ) : (

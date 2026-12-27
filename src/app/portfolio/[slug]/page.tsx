@@ -6,6 +6,7 @@ import { ButtonLink } from "@/components/button";
 import { ProjectMedia } from "@/components/media";
 import { DemoBadge } from "@/components/project-card";
 import { getProject, projects } from "@/data/projects";
+import { asset } from "@/lib/asset";
 import { ratio } from "@/lib/ratio";
 import { pageMetadata } from "@/lib/site";
 
@@ -44,8 +45,8 @@ export default async function ProjectPage({ params }: Props) {
         <div className={wide ? "" : "lg:order-1"}>
           {project.video ? (
             <video
-              src={project.video}
-              poster={project.cover}
+              src={asset(project.video)}
+              poster={asset(project.cover)}
               controls
               loop
               playsInline

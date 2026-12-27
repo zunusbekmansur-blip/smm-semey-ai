@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import type { Project } from "@/data/projects";
+import { asset } from "@/lib/asset";
 import { ratio } from "@/lib/ratio";
 
 type Props = {
@@ -47,7 +48,7 @@ export function ProjectMedia({ project, sizes, priority, className = "" }: Props
       {project.video && (
         <video
           ref={ref}
-          data-src={project.video}
+          data-src={asset(project.video)}
           muted
           loop
           playsInline
